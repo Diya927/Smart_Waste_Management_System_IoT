@@ -49,6 +49,15 @@ Traditional waste management systems rely on scheduled collection routes. Vehicl
 Below is the optimized, multi-component physical circuit schematic designed for edge data collection.
 ![Circuit Schematic](./circuit_diagram/circuit_simulation.png)
 
+### 🚨 Real-Time Local State Machine Execution (Wokwi Outputs)
+Visual validation of the hardware display layer reflecting immediate sensor thresholds across state boundaries:
+*   **Empty State (0-40% Capacity):** Baseline monitoring operational window.
+    ![Empty State](./images/state_empty.png)
+*   **Half-Full State (40-80% Capacity):** Fill levels accumulating safely.
+    ![Half-Full State](./images/state_half_full.png)
+*   **Full Critical Alert State (>80% Capacity):** Triggers visual LED glow and continuous audio buzzer dispatch alerts.
+    ![Full State Alert](./images/state_full_alert.png)
+
 ### 🖥️ Core Local Simulation Analytics Trace
 The backend console validating our mathematical scaling formulas during incremental filling simulation cycles.
 ![Terminal Log](./images/terminal_output.png)
