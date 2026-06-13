@@ -1,0 +1,4 @@
+data/*.csv
+outputs/*.pdf
+__pycache__/
+.env

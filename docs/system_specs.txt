@@ -1,0 +1,17 @@
+==================================================
+SMART WASTE MANAGEMENT SYSTEM - HARDWARE SPECS
+==================================================
+Microcontroller Core: ESP32 DEVKIT V1
+Operating Voltage: 3.3V (Logic), 5.0V (VCC Rails)
+
+Pin Connection Map:
+--------------------------------------------------
+Component       | Pin Label   | ESP32 GPIO Target
+--------------------------------------------------
+HC-SR04 Sensor  | TRIG        | GPIO 5
+HC-SR04 Sensor  | ECHO        | GPIO 18 (Via 3.3V Divider)
+Active Buzzer   | POSITIVE    | GPIO 12
+Status LED (Red)| ANODE       | GPIO 14
+LCD 16x2 I2C    | SDA         | GPIO 21
+LCD 16x2 I2C    | SCL         | GPIO 22
+==================================================
